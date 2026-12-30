@@ -1,0 +1,29 @@
+# Python 3.12
+
+# Robot models (includes ABBIRB2600)
+ir-support==1.4.3
+ir-support-extra-robots==0.2.1
+
+# Kinematics and simulation (pinned to avoid version conflicts)
+roboticstoolbox-python==1.1.1
+spatialgeometry==1.3.0
+spatialmath-python>=1.1.16,<1.2.0
+swift-sim==1.1.0
+
+# Math
+numpy>=1.26.4,<2.0.0
+scipy
+
+# Computer vision and calibration
+opencv-python==4.11.0.86
+opencv-contrib-python==4.11.0.86
+
+# Virtual RGB-D camera and mesh handling
+pyrender
+trimesh>=4.4.3,<5.0.0
+
+# GUI
+PySide6
+
+# Testing
+pytest>=8.0.0,<9.0.0
